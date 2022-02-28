@@ -25,8 +25,8 @@ The ``BaseEvent`` class is the barebones event class you should derive from if n
 # Abstract Methods
 |AccessModifier|ReturnType|Name|Params|Description|
 |--|--|--|--|--|
-|protected|bool|CanExecute|-|Executes the event|
-|protected|bool|Execute|-|Can the event be executed?|
+|protected|bool|CanExecute|-|Can the event be executed?|
+|protected|bool|Execute|-|Executes the event|
 
 #
 
